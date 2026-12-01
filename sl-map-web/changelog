@@ -1,3 +1,9 @@
+sl-map-web (0.11.6-1) unstable; urgency=medium
+
+  * Miscellaneous tasks - dependencies - Update sha2 to 0.11.3 and ipnet to 2.12.3
+
+ -- Matthias Hörmann <mhoermann@gmail.com>  Tue, 01 Dec 2026 14:15:46 +0100
+
 sl-map-web (0.11.5-1) unstable; urgency=medium
 
   * Miscellaneous tasks - dependencies - Update clap to 4.6.10 and sha2 to 0.11.2

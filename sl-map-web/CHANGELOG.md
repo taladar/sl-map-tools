@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.6 - 2026-12-01 13:15:45Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update sha2 to 0.11.3 and ipnet to 2.12.3
+
 ## 0.11.5 - 2026-11-26 18:06:28Z
 
 ### ⚙️ Miscellaneous Tasks

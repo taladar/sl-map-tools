@@ -16,7 +16,7 @@ exclude = [".env", "tarpaulin-report.html", "tarpaulin-report.json"]
 [dependencies]
 ab_glyph = "0.2.32"
 derive_more = { version = "2.1.1", features = ["debug"] }
-http = "1.5.0"
+http = "1.6.0"
 http-cache-semantics = { version = "3.0.0", features = ["reqwest"] }
 image = { version = "0.25.10", default-features = false, features = [
     "jpeg",
@@ -26,7 +26,7 @@ image = { version = "0.25.10", default-features = false, features = [
 imageproc = "0.27.0"
 lru = "0.19.2"
 ratelimit = "2.0.0"
-redb = "5.0.0"
+redb = "5.0.1"
 reqwest = { version = "0.13.5", features = ["native-tls-vendored"] }
 serde_json = "1.0.154"
 skrifa = "0.50.0"

@@ -1,1 +1,2 @@
 *.sql sqldialect=sqlite
+sl-map-web/migrations/0008_user_audit_set_null.sql skipchecks=sql:::sqlfluff-format;;;applied[[space]]sqlx[[space]]migration,[[space]]reformatting[[space]]changes[[space]]its[[space]]checksum|sql:::sqlfluff;;;applied[[space]]sqlx[[space]]migration,[[space]]reformatting[[space]]changes[[space]]its[[space]]checksum

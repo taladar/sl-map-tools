@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.4 - 2026-12-04 10:43:19Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update clap to 4.6.10 and sha2 to 0.11.2
+- *(release)* Release new version
+- *(dependencies)* Update sha2 to 0.11.3 and ipnet to 2.12.3
+- *(release)* Release new version
+- *(dependencies)* Update http to 1.6.0, redb to 5.0.1 and pin-project-lite to
+  0.2.19
+
 ## 0.9.3 - 2026-11-24 18:38:42Z
 
 ### ⚙️ Miscellaneous Tasks

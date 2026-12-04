@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.7 - 2026-12-04 10:43:20Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update http to 1.6.0, redb to 5.0.1 and pin-project-lite to
+  0.2.19
+
 ## 0.11.6 - 2026-12-01 13:15:45Z
 
 ### ⚙️ Miscellaneous Tasks

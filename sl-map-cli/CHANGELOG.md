@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.13.5 - 2026-12-04 10:43:19Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update sha2 to 0.11.3 and ipnet to 2.12.3
+- *(release)* Release new version
+- *(dependencies)* Update http to 1.6.0, redb to 5.0.1 and pin-project-lite to
+  0.2.19
+
 ## 0.13.4 - 2026-11-26 18:06:28Z
 
 ### ⚙️ Miscellaneous Tasks

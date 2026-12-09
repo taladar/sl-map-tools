@@ -3672,7 +3672,7 @@ dependencies = [
 
 [[package]]
 name = "sl-chat-log-parser"
-version = "0.11.1"
+version = "0.11.2"
 dependencies = [
  "ariadne",
  "bytesize",
@@ -3693,7 +3693,7 @@ dependencies = [
 
 [[package]]
 name = "sl-glw"
-version = "0.9.5"
+version = "0.9.6"
 dependencies = [
  "ab_glyph",
  "fs-err",
@@ -3719,7 +3719,7 @@ dependencies = [
 
 [[package]]
 name = "sl-map-apis"
-version = "0.13.5"
+version = "0.13.6"
 dependencies = [
  "ab_glyph",
  "derive_more",
@@ -3745,7 +3745,7 @@ dependencies = [
 
 [[package]]
 name = "sl-map-cli"
-version = "0.13.6"
+version = "0.13.7"
 dependencies = [
  "ab_glyph",
  "clap",
@@ -3771,7 +3771,7 @@ dependencies = [
 
 [[package]]
 name = "sl-map-web"
-version = "0.11.8"
+version = "0.11.9"
 dependencies = [
  "ab_glyph",
  "argon2",
@@ -3814,7 +3814,7 @@ dependencies = [
 
 [[package]]
 name = "sl-types"
-version = "0.13.1"
+version = "0.13.2"
 dependencies = [
  "chumsky",
  "nutype",

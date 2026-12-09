@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.9 - 2026-12-09 16:52:50Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(release)* Remove macOS targets from the release workflows
+- *(dependencies)* Update serde to 1.0.230 (1.0.229 yanked) and rand to 0.10.5
+
 ## 0.11.8 - 2026-12-07 17:03:29Z
 
 ### ⚙️ Miscellaneous Tasks

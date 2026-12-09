@@ -3,7 +3,7 @@ name = "sl-map-cli"
 description = "Makes the SL map functionality available on the CLI"
 readme = "README.md"
 license = "MIT OR Apache-2.0"
-version = "0.13.6"
+version = "0.13.7"
 authors = ["Matthias Hörmann <mhoermann@gmail.com>"]
 edition = "2024"
 publish = true
@@ -46,9 +46,9 @@ log-panics = { version = "2.1.0", features = ["with-backtrace"] }
 ratelimit = "2.0.0"
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
-sl-glw = { path = "../sl-glw", version = "0.9.5" }
-sl-map-apis = { path = "../sl-map-apis", version = "0.13.5" }
-sl-types = { path = "../sl-types", version = "0.13.1" }
+sl-glw = { path = "../sl-glw", version = "0.9.6" }
+sl-map-apis = { path = "../sl-map-apis", version = "0.13.6" }
+sl-types = { path = "../sl-types", version = "0.13.2" }
 thiserror = { version = "2.0.21" }
 tokio = { version = "1.54.1", features = ["full"] }
 tracing = { version = "0.1.44" }

@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.13.2 - 2026-12-09 16:52:50Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update lru to 0.19.2
+- *(release)* Release new version
+- *(dependencies)* Update clap to 4.6.10 and sha2 to 0.11.2
+- *(release)* Release new version
+- *(dependencies)* Update sha2 to 0.11.3 and ipnet to 2.12.3
+- *(release)* Release new version
+- *(dependencies)* Update http to 1.6.0, redb to 5.0.1 and pin-project-lite to
+  0.2.19
+- *(release)* Release new version
+- *(dependencies)* Update serde_json to 1.0.157 for RUSTSEC-2026-0649 and
+  RUSTSEC-2026-0650
+- *(release)* Release new version
+- *(dependencies)* Update serde to 1.0.230 (1.0.229 yanked) and rand to 0.10.5
+
 ## 0.13.1 - 2026-11-23 13:23:56Z
 
 ### ⚙️ Miscellaneous Tasks

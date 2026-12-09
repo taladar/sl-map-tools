@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.6 - 2026-12-09 16:52:50Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update serde to 1.0.230 (1.0.229 yanked) and rand to 0.10.5
+
 ## 0.9.5 - 2026-12-07 17:03:29Z
 
 ### ⚙️ Miscellaneous Tasks

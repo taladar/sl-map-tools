@@ -1,3 +1,9 @@
+sl-map-cli (0.13.7-1) unstable; urgency=medium
+
+  * Miscellaneous tasks - dependencies - Update serde to 1.0.230 (1.0.229 yanked) and rand to 0.10.5
+
+ -- Matthias Hörmann <mhoermann@gmail.com>  Wed, 09 Dec 2026 17:52:50 +0100
+
 sl-map-cli (0.13.6-1) unstable; urgency=medium
 
   * Miscellaneous tasks - dependencies - Update serde_json to 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650

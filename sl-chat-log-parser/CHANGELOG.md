@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.3 - 2026-12-23 16:54:05Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update dependencies, owned_ttf_parser 0.25.1 is yanked
+
 ## 0.11.2 - 2026-12-09 16:52:50Z
 
 ### ⚙️ Miscellaneous Tasks

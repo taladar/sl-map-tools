@@ -16,7 +16,7 @@ categories = ["api-bindings", "rendering", "visualization"]
 exclude = [".env", "tarpaulin-report.html", "tarpaulin-report.json"]
 
 [dependencies]
-ab_glyph = "0.2.32"
+ab_glyph = "0.2.33"
 http-cache-semantics = { version = "3.0.0", features = ["reqwest"] }
 image = { version = "0.25.10", default-features = false, features = [
     "jpeg",
@@ -31,16 +31,16 @@ serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 sl-map-apis = { path = "../sl-map-apis", version = "0.13.6" }
 sl-types = { path = "../sl-types", version = "0.13.2" }
-thiserror = "2.0.21"
-tokio = { version = "1.54.1", features = ["full"] }
-tracing = "0.1.44"
+thiserror = "2.0.24"
+tokio = { version = "1.55.0", features = ["full"] }
+tracing = "0.1.45"
 url = "2.5"
 
 [dev-dependencies]
-fs-err = "3.3.2"
+fs-err = "3.3.3"
 pretty_assertions = "1.4.1"
 tempfile = "3.27.0"
-tokio = { version = "1.54.1", features = ["full", "test-util"] }
+tokio = { version = "1.55.0", features = ["full", "test-util"] }
 tracing-test = "0.2.6"
 wiremock = "0.6"
 

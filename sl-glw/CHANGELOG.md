@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.8 - 2026-12-28 14:16:23Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update thiserror to 2.0.27 and tokio to 1.55.1
+
 ## 0.9.7 - 2026-12-23 16:54:05Z
 
 ### ⚙️ Miscellaneous Tasks

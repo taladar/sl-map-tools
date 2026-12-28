@@ -78,9 +78,9 @@ sl-map-apis = { path = "../sl-map-apis", version = "0.13.7" }
 sl-types = { path = "../sl-types", version = "0.13.3" }
 sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "sqlite", "macros", "migrate", "time", "uuid"] }
 subtle = "2.6.1"
-thiserror = "2.0.24"
+thiserror = "2.0.27"
 time = { version = "0.3.55", features = ["formatting", "macros", "parsing", "serde"] }
-tokio = { version = "1.55.0", features = ["full"] }
+tokio = { version = "1.55.1", features = ["full"] }
 tokio-stream = { version = "0.1.19", features = ["sync"] }
 tower-http = { version = "0.7.1", features = ["trace", "compression-gzip", "set-header"] }
 tracing = "0.1.45"

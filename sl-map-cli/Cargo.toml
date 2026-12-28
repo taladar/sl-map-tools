@@ -49,8 +49,8 @@ serde_json = "1.0.157"
 sl-glw = { path = "../sl-glw", version = "0.9.7" }
 sl-map-apis = { path = "../sl-map-apis", version = "0.13.7" }
 sl-types = { path = "../sl-types", version = "0.13.3" }
-thiserror = { version = "2.0.24" }
-tokio = { version = "1.55.0", features = ["full"] }
+thiserror = { version = "2.0.27" }
+tokio = { version = "1.55.1", features = ["full"] }
 tracing = { version = "0.1.45" }
 tracing-appender = { version = "0.2.6" }
 tracing-subscriber = { version = "0.3.24", features = [

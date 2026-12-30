@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.9 - 2026-12-30 13:18:35Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update lru to 0.19.3 and reqwest to 0.13.6
+
 ## 0.9.8 - 2026-12-28 14:16:23Z
 
 ### ⚙️ Miscellaneous Tasks

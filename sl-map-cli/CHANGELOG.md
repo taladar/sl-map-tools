@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.10 - 2026-12-30 13:18:35Z
+
+### ⚙️ Miscellaneous Tasks
+
+- Remove the unused push-deploy-branches.sh
+- *(dependencies)* Update lru to 0.19.3 and reqwest to 0.13.6
+
 ## 0.13.9 - 2026-12-28 14:16:23Z
 
 ### ⚙️ Miscellaneous Tasks

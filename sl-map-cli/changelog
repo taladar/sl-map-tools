@@ -1,3 +1,9 @@
+sl-map-cli (0.13.10-1) unstable; urgency=medium
+
+  * Miscellaneous tasks Remove the unused push-deploy-branches.sh
+
+ -- Matthias Hörmann <mhoermann@gmail.com>  Wed, 30 Dec 2026 14:18:36 +0100
+
 sl-map-cli (0.13.9-1) unstable; urgency=medium
 
   * Miscellaneous tasks - dependencies - Update thiserror to 2.0.27 and tokio to 1.55.1

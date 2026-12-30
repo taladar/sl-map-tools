@@ -24,10 +24,10 @@ image = { version = "0.25.10", default-features = false, features = [
     "rayon",
 ] }
 imageproc = "0.27.0"
-lru = "0.19.2"
+lru = "0.19.3"
 ratelimit = "2.0.0"
 redb = "5.0.1"
-reqwest = { version = "0.13.5", features = ["native-tls-vendored"] }
+reqwest = { version = "0.13.6", features = ["native-tls-vendored"] }
 serde_json = "1.0.157"
 skrifa = "0.50.0"
 sl-types = { path = "../sl-types", version = "0.13.4" }

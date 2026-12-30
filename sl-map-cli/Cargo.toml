@@ -13,7 +13,6 @@ categories = ["command-line-utilities"]
 
 exclude = [
     ".env",
-    "push-deploy-branches.sh",
     "tarpaulin-report.html",
     "tarpaulin-report.json",
 ]

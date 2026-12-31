@@ -109,6 +109,12 @@ for p in "${workspace_binary_crates[@]}"; do
   popd >/dev/null
 done
 
+# cargo set-version also raises the version requirement in dependent workspace
+# crates, which may not be among the released packages
+for c in "${all_workspace_crates[@]}"; do
+  git add "${c}/Cargo.toml"
+done
+
 git commit -m "chore(release): Release new version"
 
 for p in "${workspace_crates[@]}"; do

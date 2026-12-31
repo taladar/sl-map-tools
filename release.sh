@@ -22,7 +22,7 @@ for c in $(cargo get --delimiter LF --terminator LF workspace.members); do
   if [[ ${#generated_workspace_crates[*]} -gt 0 ]]; then
     for gc in "${generated_workspace_crates[@]}"; do
       if [[ "${c}" == "${gc}" ]]; then
-        continue
+        continue 2
       fi
     done
   fi

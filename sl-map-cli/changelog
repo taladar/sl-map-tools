@@ -1,3 +1,9 @@
+sl-map-cli (0.13.11-1) unstable; urgency=medium
+
+  * Miscellaneous tasks - dependencies - Update lru, serde_json, thiserror and uuid
+
+ -- Matthias Hörmann <mhoermann@gmail.com>  Fri, 01 Jan 2027 13:14:08 +0100
+
 sl-map-cli (0.13.10-1) unstable; urgency=medium
 
   * Miscellaneous tasks Remove the unused push-deploy-branches.sh

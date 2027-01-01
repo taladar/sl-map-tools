@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.13 - 2027-01-01 12:14:08Z
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependencies)* Update lru, serde_json, thiserror and uuid
+
 ## 0.11.12 - 2026-12-30 13:18:35Z
 
 ### ⚙️ Miscellaneous Tasks
